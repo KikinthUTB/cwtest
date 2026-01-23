@@ -1,0 +1,18 @@
+﻿CWGfile 100
+
+group DrawingNode
+  width = 2000
+  height = 2000
+  rectangle "rectangle_1"
+    x = -805.9311 y = -73.4192 width = 3634.6633 height = 2159.4409
+    fill = solid
+      color = ( 0 0 0 0.486 )
+    end_fill
+    stroke = solid
+      color = ( 1 0 0 1 )
+      style = full
+      linecap = flat
+      width = 2
+    end_stroke
+  end_rectangle
+end_group

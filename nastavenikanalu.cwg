@@ -1,0 +1,196 @@
+﻿CWGfile 100
+
+group DrawingNode
+  width = 510
+  height = 686
+  text "text_1"
+    string = "Vstupní rozsah"
+    x = 172
+    y = 190
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_2"
+    transform = 1 0 0 1 72 160 
+    string = "Rozsah veličiny"
+    x = 250
+    y = 30
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_3"
+    string = "Od"
+    x = 97
+    y = 215
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = center
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_4"
+    transform = 1 0 0 1 72 160 
+    string = "Do"
+    x = 25
+    y = 95
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = center
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_5"
+    transform = 1 0 0 1 72 160 
+    string = "Od"
+    x = 325
+    y = 55
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = center
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_6"
+    transform = 1 0 0 1 72 160 
+    string = "Do"
+    x = 325
+    y = 95
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = center
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_7"
+    transform = 1 0 0 1 72 160 
+    string = ">>"
+    x = 175
+    y = 75
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = center
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_8"
+    string = "Nastavení kanálu stanice"
+    x = 250
+    y = 20
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 18
+    justify = center
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_9"
+    string = "ID"
+    x = 12
+    y = 60
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 14
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_10"
+    string = "Název"
+    x = 172
+    y = 60
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 14
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_11"
+    string = "Poznámka"
+    x = 11
+    y = 95
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 14
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_12"
+    string = "Převod"
+    x = 8
+    y = 160
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 18
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_13"
+    string = "Kalibrace"
+    x = 8
+    y = 323
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 18
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_14"
+    string = "Počet bodů"
+    x = 14
+    y = 353
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_16"
+    string = "Nastavení ventilu"
+    x = 8
+    y = 445
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 18
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_14"
+    string = "Manuální průtok (m³/h)"
+    x = 14
+    y = 475
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 12
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+  text "text_14"
+    string = "Stav ventilu"
+    x = 14
+    y = 564
+    font_family = "Tahoma"
+    font_style = bold
+    font_size = 14
+    justify = left
+    vertical_justify = center
+    color = ( 0 0 0 1 )
+  end_text
+end_group

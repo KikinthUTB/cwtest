@@ -1,0 +1,33 @@
+﻿CWGfile 100
+
+group DrawingNode
+  width = 878
+  height = 424
+  line "line_1"
+    x1 = 430 y1 = -14.9999 x2 = 430 y2 = 490.7756
+    stroke = solid
+      color = ( 0 0.502 1 0.4 )
+      style = full
+      linecap = flat
+      width = 2
+    end_stroke
+  end_line
+  line "line_2"
+    x1 = 431 y1 = 82 x2 = 1015.1233 y2 = 82
+    stroke = solid
+      color = ( 0 0.502 1 0.4 )
+      style = full
+      linecap = flat
+      width = 2
+    end_stroke
+  end_line
+  line "line_3"
+    x1 = 429 y1 = 151 x2 = -112.0036 y2 = 151.0001
+    stroke = solid
+      color = ( 0 0.502 1 0.4 )
+      style = full
+      linecap = flat
+      width = 2
+    end_stroke
+  end_line
+end_group
