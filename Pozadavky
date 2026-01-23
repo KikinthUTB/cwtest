@@ -1,0 +1,198 @@
+Požiadavky na funkčnost aplikácie pre meranie a povelovanie potrubného systému rozvodu SV v ŽOS Trnava
+- Spresnená funkčnosť oproti pôvodnej CP
+
+Popis funkcí
+
+SIGNÁLY
+
+Limit počtu signálů v aplikaci bude 999 pro každou ze skupin:
+- Analogové IN
+- Analogové OUT
+- Digitální IN
+- Digitální OUT
+
+ANALOGOVÉ SIGNÁLY
+
+A) Lze nastavovat lineární přepočet pro vstupy signál -> hodnota,
+   respektive hodnota -> signál pro výstupní kanály.
+
+B) Pro všechny hodnoty bude možnost výpočtů statistických hodnot
+   za určité období:
+   - průměr
+   - minimum
+   - maximum
+   - suma
+
+C) Grafické zobrazení naměřených a statistických hodnot.
+
+DIGITÁLNÍ SIGNÁLY
+
+A) Lze nastavovat invertování pro vstupy signál -> hodnota,
+   respektive hodnota -> signál pro výstupní kanály.
+
+B) Pro všechny hodnoty bude možnost výpočtů průměrné hodnoty
+   za určité období.
+
+C) Zobrazení historie změn hodnot.
+
+D) Štatistika za určité obdobie (deň, týždeň, mesiac, rok):
+   - priemerné hodnoty
+   - minimum
+   - maximum
+   - sumárny čas otvorené/zatvorené
+
+PRO VŠECHNY SIGNÁLY SPOLEČNĚ
+
+A) Archivace průběhů.
+B) Alarmy signálů - nastavení limitů a varování (dolní a horní).
+C) Rozdělení signálů do skupin podle stromové struktury.
+D) Pro všechny výstupní signály možnost časových plánů.
+E) Možnost měření v sekundových intervalech, poté možnost
+   průměrování starších dat pro zmenšení datového prostoru.
+
+PROTOKOLY / VIZUALIZACE
+
+Automatizace zasílaných protokolů dle požadavků zákazníka.
+
+Například:
+- Týdenní přehled - statistika za delší období.
+- Přehled potenciálních úniků v závislosti na automatickém
+  uzavírání ventilů.
+- Energetický přehled stavu výroby stlačeného vzduchu.
+- Trendy vývoje jednotlivých sledovaných veličin:
+  nárůst, pokles, náhlý nárůst, náhlý pokles.
+
+1. HLAVNÍ OBRAZOVKA
+
+Přehledná obrazovka v kvalitě GIS zobrazující na půdoryse
+dotčeného výřezu areálu nebo jednotlivých výrobních hal:
+
+- zdroje SV
+- hlavní větve rozvodu SV (zjednodušené)
+- měřicí místa a aktuální hodnotu průtoku s barevným zvýrazněním
+- zóny areálu (haly) ovlivněné z aktuálního měřicího/uzavíracího místa
+- uzavírací místa a aktuální stav (otevřeno/zavřeno, ručně/automat)
+- stav časového plánu pro aktuální den
+  (plánovaný čas otevření a zavření)
+- graf denní historie odběru/průtoku SV ve zvoleném bodě měření
+  s možností volby historie (např. poslední 2 roky)
+- aktuální alarmová hlášení za den
+
+2. OBRAZOVKY JEDNOTLIVÝCH MĚŘICÍCH A UZAVÍRACÍCH MÍST
+
+Detail měřicího a uzavíracího místa s možností volby:
+- den
+- týden
+- měsíc
+- rok
+a s možností volby konkrétního data.
+
+Graf porovnání:
+Možnost zvolit více časových intervalů stejné délky
+(dny v týdnu, týdny, měsíce v roce) pro porovnání.
+
+Graf meziročního porovnání, např.:
+- 01/2025 vs 01/2024
+- 37. týden 2025 vs 37. týden 2024
+- 2025 vs 2024
+- 3.2.2025 vs 3.2.2024
+- Velikonoce 2025 vs Velikonoce 2024
+
+Možnost zobrazení trendů sledovaných veličin
+(měřených i zadávaných).
+
+3. OBRAZOVKA ZADÁVÁNÍ ČASOVÉHO PLÁNU
+
+Celý týden na jedné obrazovce pro jedno uzavírací místo
+se základní grafickou historií odběru a časového plánu.
+Řízený přístup uživatele z výroby.
+
+4. OBRAZOVKA PŘEHLEDU ČASOVÝCH PLÁNŮ
+
+Přehled všech uzavíracích míst s historií:
+- času změny
+- uživatele, který změnu provedl
+Řízený přístup (dispečeři, manažeři).
+
+5. OBRAZOVKA STATISTIKY UŽIVATELŮ
+
+A) Počty přístupů, včetně časů a navštívených obrazovek.
+B) Statistiky návštěv jednotlivých obrazovek, dat a grafů,
+   i po jednotlivých uživatelích.
+
+6. OBRAZOVKA ALARMŮ
+
+Přehled všech alarmových hlášení:
+- nepotvrzené: text, datum a čas
+- potvrzené: text, uživatel, datum a čas potvrzení
+
+7. OBRAZOVKA NASTAVENÍ ALARMŮ
+
+Měřicí místo s:
+- denní historií odběru
+- grafickým zobrazením alarmových hranic
+
+Možnost nastavení:
+- graficky
+- numericky
+pro 7 dní v týdnu + svátky + odstávky
+včetně stavu zavřené větve.
+
+8. OBRAZOVKA TVORBY REPORTŮ
+
+Možnost vytvořit vlastní report z uložených dat
+a nastavit:
+- interval generování
+- automatické zasílání
+
+Speciální report:
+Export pro roční a čtvrtletní plánování.
+
+9. UŽIVATELSKÁ NÁSTĚNKA
+
+Možnost integrovat do jedné obrazovky:
+- vybraná data
+- grafy
+- další obrazovky
+
+10. ENERGETICKÉ VYHODNOCENÍ VÝROBY SV
+
+A) Porovnání výroby SV a energetické spotřeby
+   celkem i po jednotlivých větvích
+   (technické jednotky i náklady).
+
+B) Možnost zadání:
+   - nákladů na energie
+   - ostatních měsíčních nákladů
+   - přiřazení nákladových středisek k větvím
+   - procentuální podíly
+
+C) Rozdělení měsíčních a ročních nákladů
+   na jednotlivá střediska.
+
+LOGIN SYSTÉM
+
+Víceúrovňový login systém.
+Možnost nastavení přístupových úrovní dle požadavků zákazníka.
+
+ZÁLOHOVÁNÍ DATABÁZE
+
+Zálohování SQL databáze:
+- lokálně
+- nebo na vzdálené úložiště
+
+EXPORT DAT
+
+1) CSV
+2) Excel (v případě zakoupení licence)
+
+JSON ROZHRANÍ
+
+Možnost vytvoření JSON rozhraní
+pro přístup k datům třetích aplikací.
+
+WEBOVÉ ROZHRANÍ
+
+Možnost navázání na aplikaci.
+Cenová nabídka bude připravena až po dokončení základu
+a upřesnění aktuálních potřeb společnosti ŽOS.
